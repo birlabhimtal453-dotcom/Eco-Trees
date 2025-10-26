@@ -1,0 +1,49 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #e9f5e9, #d6f5d6);
+  color: #333;
+  text-align: center;
+  margin: 0;
+}
+
+header {
+  background-color: #2e8b57;
+  color: white;
+  padding: 1rem;
+}
+
+.tree-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 2rem;
+}
+
+.tree-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-decoration: none;
+  color: black;
+  width: 200px;
+  transition: transform 0.3s;
+}
+
+.tree-card:hover {
+  transform: scale(1.05);
+}
+
+.tree-card img {
+  width: 100%;
+  border-radius: 15px 15px 0 0;
+}
+
+.tree-page {
+  padding: 2rem;
+}
+
+.tree-page img {
+  width: 80%;
+  border-radius: 20px;
+}
